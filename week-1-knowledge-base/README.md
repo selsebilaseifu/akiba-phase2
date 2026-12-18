@@ -25,6 +25,9 @@ week-1-knowledge-base/
 ├── requirements.txt
 └── README.md
 ```
+## ERD
+
+![ERD diagram](docs/erd.png)
 ## Database Design Task 2
 
 The database stores a knowledge base where users write documents, and each
